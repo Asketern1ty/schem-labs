@@ -1,0 +1,888 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II 64-Bit"
+// VERSION "Version 13.1.0 Build 162 10/23/2013 SJ Web Edition"
+
+// DATE "05/21/2026 12:29:55"
+
+// 
+// Device: Altera EP3C5F256C8 Package FBGA256
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module MEGA_Katolikov_SM (
+	z1,
+	x1,
+	y1,
+	z2,
+	x2,
+	y2,
+	z3,
+	x3,
+	y3,
+	z4,
+	x4,
+	y4,
+	z5,
+	x5,
+	y5,
+	z6,
+	x6,
+	y6,
+	z7,
+	x7,
+	y7,
+	z8,
+	x8,
+	y8,
+	z9,
+	x9,
+	y9,
+	z10,
+	x10,
+	y10,
+	z11);
+output 	z1;
+input 	x1;
+input 	y1;
+output 	z2;
+input 	x2;
+input 	y2;
+output 	z3;
+input 	x3;
+input 	y3;
+output 	z4;
+input 	x4;
+input 	y4;
+output 	z5;
+input 	x5;
+input 	y5;
+output 	z6;
+input 	x6;
+input 	y6;
+output 	z7;
+input 	x7;
+input 	y7;
+output 	z8;
+input 	x8;
+input 	y8;
+output 	z9;
+input 	x9;
+input 	y9;
+output 	z10;
+input 	x10;
+input 	y10;
+output 	z11;
+
+// Design Ports Information
+// z1	=>  Location: PIN_J1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z2	=>  Location: PIN_L3,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z3	=>  Location: PIN_R3,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z4	=>  Location: PIN_L6,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z5	=>  Location: PIN_T4,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z6	=>  Location: PIN_A11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z7	=>  Location: PIN_D12,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z8	=>  Location: PIN_B11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z9	=>  Location: PIN_B13,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z10	=>  Location: PIN_A12,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// z11	=>  Location: PIN_D14,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x1	=>  Location: PIN_B3,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y1	=>  Location: PIN_J2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x2	=>  Location: PIN_L4,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y2	=>  Location: PIN_N2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x3	=>  Location: PIN_J14,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y3	=>  Location: PIN_A7,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y4	=>  Location: PIN_N1,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x4	=>  Location: PIN_K6,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x5	=>  Location: PIN_J11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y5	=>  Location: PIN_P2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x6	=>  Location: PIN_G11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y6	=>  Location: PIN_F15,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x7	=>  Location: PIN_A14,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y7	=>  Location: PIN_F10,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x8	=>  Location: PIN_J15,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y8	=>  Location: PIN_J12,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x9	=>  Location: PIN_C2,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y9	=>  Location: PIN_P15,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// x10	=>  Location: PIN_C15,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// y10	=>  Location: PIN_D15,	 I/O Standard: 2.5 V,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \z1~output_o ;
+wire \z2~output_o ;
+wire \z3~output_o ;
+wire \z4~output_o ;
+wire \z5~output_o ;
+wire \z6~output_o ;
+wire \z7~output_o ;
+wire \z8~output_o ;
+wire \z9~output_o ;
+wire \z10~output_o ;
+wire \z11~output_o ;
+wire \y1~input_o ;
+wire \x1~input_o ;
+wire \inst|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ;
+wire \x2~input_o ;
+wire \y2~input_o ;
+wire \inst12|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ;
+wire \y3~input_o ;
+wire \x3~input_o ;
+wire \inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire \inst13|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ;
+wire \y4~input_o ;
+wire \x4~input_o ;
+wire \inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire \y5~input_o ;
+wire \inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire \x5~input_o ;
+wire \inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire \y6~input_o ;
+wire \x6~input_o ;
+wire \y7~input_o ;
+wire \x7~input_o ;
+wire \inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire \inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire \x8~input_o ;
+wire \y8~input_o ;
+wire \inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire \x9~input_o ;
+wire \y9~input_o ;
+wire \y10~input_o ;
+wire \inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire \x10~input_o ;
+wire \inst20|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ;
+wire [0:0] \inst18|LPM_ADD_SUB_component|auto_generated|sum_eqn ;
+wire [0:0] \inst19|LPM_ADD_SUB_component|auto_generated|sum_eqn ;
+wire [0:0] \inst14|LPM_ADD_SUB_component|auto_generated|sum_eqn ;
+wire [0:0] \inst15|LPM_ADD_SUB_component|auto_generated|sum_eqn ;
+wire [0:0] \inst17|LPM_ADD_SUB_component|auto_generated|sum_eqn ;
+wire [0:0] \inst20|LPM_ADD_SUB_component|auto_generated|sum_eqn ;
+wire [0:0] \inst16|LPM_ADD_SUB_component|auto_generated|sum_eqn ;
+
+
+// Location: IOOBUF_X0_Y10_N16
+cycloneiii_io_obuf \z1~output (
+	.i(\inst|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z1~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z1~output .bus_hold = "false";
+defparam \z1~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y7_N2
+cycloneiii_io_obuf \z2~output (
+	.i(\inst12|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z2~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z2~output .bus_hold = "false";
+defparam \z2~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X1_Y0_N9
+cycloneiii_io_obuf \z3~output (
+	.i(\inst13|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z3~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z3~output .bus_hold = "false";
+defparam \z3~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X0_Y9_N9
+cycloneiii_io_obuf \z4~output (
+	.i(\inst14|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z4~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z4~output .bus_hold = "false";
+defparam \z4~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X5_Y0_N16
+cycloneiii_io_obuf \z5~output (
+	.i(\inst15|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z5~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z5~output .bus_hold = "false";
+defparam \z5~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X25_Y24_N16
+cycloneiii_io_obuf \z6~output (
+	.i(\inst16|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z6~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z6~output .bus_hold = "false";
+defparam \z6~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X30_Y24_N2
+cycloneiii_io_obuf \z7~output (
+	.i(\inst17|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z7~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z7~output .bus_hold = "false";
+defparam \z7~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X25_Y24_N23
+cycloneiii_io_obuf \z8~output (
+	.i(\inst18|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z8~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z8~output .bus_hold = "false";
+defparam \z8~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X30_Y24_N23
+cycloneiii_io_obuf \z9~output (
+	.i(\inst19|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z9~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z9~output .bus_hold = "false";
+defparam \z9~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X25_Y24_N2
+cycloneiii_io_obuf \z10~output (
+	.i(\inst20|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z10~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z10~output .bus_hold = "false";
+defparam \z10~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X32_Y24_N16
+cycloneiii_io_obuf \z11~output (
+	.i(\inst20|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\z11~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \z11~output .bus_hold = "false";
+defparam \z11~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y10_N1
+cycloneiii_io_ibuf \y1~input (
+	.i(y1),
+	.ibar(gnd),
+	.o(\y1~input_o ));
+// synopsys translate_off
+defparam \y1~input .bus_hold = "false";
+defparam \y1~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X3_Y24_N22
+cycloneiii_io_ibuf \x1~input (
+	.i(x1),
+	.ibar(gnd),
+	.o(\x1~input_o ));
+// synopsys translate_off
+defparam \x1~input .bus_hold = "false";
+defparam \x1~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N8
+cycloneiii_lcell_comb \inst|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 (
+// Equation(s):
+// \inst|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout  = \y1~input_o  $ (\x1~input_o )
+
+	.dataa(gnd),
+	.datab(gnd),
+	.datac(\y1~input_o ),
+	.datad(\x1~input_o ),
+	.cin(gnd),
+	.combout(\inst|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 .lut_mask = 16'h0FF0;
+defparam \inst|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y6_N22
+cycloneiii_io_ibuf \x2~input (
+	.i(x2),
+	.ibar(gnd),
+	.o(\x2~input_o ));
+// synopsys translate_off
+defparam \x2~input .bus_hold = "false";
+defparam \x2~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y7_N15
+cycloneiii_io_ibuf \y2~input (
+	.i(y2),
+	.ibar(gnd),
+	.o(\y2~input_o ));
+// synopsys translate_off
+defparam \y2~input .bus_hold = "false";
+defparam \y2~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N10
+cycloneiii_lcell_comb \inst12|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 (
+// Equation(s):
+// \inst12|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout  = \x2~input_o  $ (\y2~input_o  $ (((\y1~input_o  & \x1~input_o ))))
+
+	.dataa(\x2~input_o ),
+	.datab(\y2~input_o ),
+	.datac(\y1~input_o ),
+	.datad(\x1~input_o ),
+	.cin(gnd),
+	.combout(\inst12|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst12|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 .lut_mask = 16'h9666;
+defparam \inst12|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X11_Y24_N1
+cycloneiii_io_ibuf \y3~input (
+	.i(y3),
+	.ibar(gnd),
+	.o(\y3~input_o ));
+// synopsys translate_off
+defparam \y3~input .bus_hold = "false";
+defparam \y3~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y10_N1
+cycloneiii_io_ibuf \x3~input (
+	.i(x3),
+	.ibar(gnd),
+	.o(\x3~input_o ));
+// synopsys translate_off
+defparam \x3~input .bus_hold = "false";
+defparam \x3~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N12
+cycloneiii_lcell_comb \inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\x2~input_o  & ((\y2~input_o ) # ((\y1~input_o  & \x1~input_o )))) # (!\x2~input_o  & (\y2~input_o  & (\y1~input_o  & \x1~input_o )))
+
+	.dataa(\x2~input_o ),
+	.datab(\y2~input_o ),
+	.datac(\y1~input_o ),
+	.datad(\x1~input_o ),
+	.cin(gnd),
+	.combout(\inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hE888;
+defparam \inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N14
+cycloneiii_lcell_comb \inst13|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 (
+// Equation(s):
+// \inst13|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout  = \y3~input_o  $ (\x3~input_o  $ (\inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))
+
+	.dataa(\y3~input_o ),
+	.datab(gnd),
+	.datac(\x3~input_o ),
+	.datad(\inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cin(gnd),
+	.combout(\inst13|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst13|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 .lut_mask = 16'hA55A;
+defparam \inst13|LPM_ADD_SUB_component|auto_generated|sum_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y7_N22
+cycloneiii_io_ibuf \y4~input (
+	.i(y4),
+	.ibar(gnd),
+	.o(\y4~input_o ));
+// synopsys translate_off
+defparam \y4~input .bus_hold = "false";
+defparam \y4~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y9_N1
+cycloneiii_io_ibuf \x4~input (
+	.i(x4),
+	.ibar(gnd),
+	.o(\x4~input_o ));
+// synopsys translate_off
+defparam \x4~input .bus_hold = "false";
+defparam \x4~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N16
+cycloneiii_lcell_comb \inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\y3~input_o  & ((\x3~input_o ) # (\inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))) # (!\y3~input_o  & (\x3~input_o  & 
+// \inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))
+
+	.dataa(\y3~input_o ),
+	.datab(gnd),
+	.datac(\x3~input_o ),
+	.datad(\inst12|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cin(gnd),
+	.combout(\inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hFAA0;
+defparam \inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N18
+cycloneiii_lcell_comb \inst14|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] (
+// Equation(s):
+// \inst14|LPM_ADD_SUB_component|auto_generated|sum_eqn [0] = \y4~input_o  $ (\x4~input_o  $ (\inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))
+
+	.dataa(gnd),
+	.datab(\y4~input_o ),
+	.datac(\x4~input_o ),
+	.datad(\inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cin(gnd),
+	.combout(\inst14|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.cout());
+// synopsys translate_off
+defparam \inst14|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .lut_mask = 16'hC33C;
+defparam \inst14|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y4_N15
+cycloneiii_io_ibuf \y5~input (
+	.i(y5),
+	.ibar(gnd),
+	.o(\y5~input_o ));
+// synopsys translate_off
+defparam \y5~input .bus_hold = "false";
+defparam \y5~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N4
+cycloneiii_lcell_comb \inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\y4~input_o  & ((\x4~input_o ) # (\inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))) # (!\y4~input_o  & (\x4~input_o  & 
+// \inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))
+
+	.dataa(gnd),
+	.datab(\y4~input_o ),
+	.datac(\x4~input_o ),
+	.datad(\inst13|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cin(gnd),
+	.combout(\inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hFCC0;
+defparam \inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y9_N22
+cycloneiii_io_ibuf \x5~input (
+	.i(x5),
+	.ibar(gnd),
+	.o(\x5~input_o ));
+// synopsys translate_off
+defparam \x5~input .bus_hold = "false";
+defparam \x5~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N6
+cycloneiii_lcell_comb \inst15|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] (
+// Equation(s):
+// \inst15|LPM_ADD_SUB_component|auto_generated|sum_eqn [0] = \y5~input_o  $ (\inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  $ (\x5~input_o ))
+
+	.dataa(gnd),
+	.datab(\y5~input_o ),
+	.datac(\inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datad(\x5~input_o ),
+	.cin(gnd),
+	.combout(\inst15|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.cout());
+// synopsys translate_off
+defparam \inst15|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .lut_mask = 16'hC33C;
+defparam \inst15|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X1_Y11_N0
+cycloneiii_lcell_comb \inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\y5~input_o  & ((\inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ) # (\x5~input_o ))) # (!\y5~input_o  & 
+// (\inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  & \x5~input_o ))
+
+	.dataa(gnd),
+	.datab(\y5~input_o ),
+	.datac(\inst14|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datad(\x5~input_o ),
+	.cin(gnd),
+	.combout(\inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hFCC0;
+defparam \inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y18_N15
+cycloneiii_io_ibuf \y6~input (
+	.i(y6),
+	.ibar(gnd),
+	.o(\y6~input_o ));
+// synopsys translate_off
+defparam \y6~input .bus_hold = "false";
+defparam \y6~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y20_N15
+cycloneiii_io_ibuf \x6~input (
+	.i(x6),
+	.ibar(gnd),
+	.o(\x6~input_o ));
+// synopsys translate_off
+defparam \x6~input .bus_hold = "false";
+defparam \x6~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N0
+cycloneiii_lcell_comb \inst16|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] (
+// Equation(s):
+// \inst16|LPM_ADD_SUB_component|auto_generated|sum_eqn [0] = \inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  $ (\y6~input_o  $ (\x6~input_o ))
+
+	.dataa(gnd),
+	.datab(\inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datac(\y6~input_o ),
+	.datad(\x6~input_o ),
+	.cin(gnd),
+	.combout(\inst16|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.cout());
+// synopsys translate_off
+defparam \inst16|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .lut_mask = 16'hC33C;
+defparam \inst16|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X23_Y24_N8
+cycloneiii_io_ibuf \y7~input (
+	.i(y7),
+	.ibar(gnd),
+	.o(\y7~input_o ));
+// synopsys translate_off
+defparam \y7~input .bus_hold = "false";
+defparam \y7~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X28_Y24_N1
+cycloneiii_io_ibuf \x7~input (
+	.i(x7),
+	.ibar(gnd),
+	.o(\x7~input_o ));
+// synopsys translate_off
+defparam \x7~input .bus_hold = "false";
+defparam \x7~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N2
+cycloneiii_lcell_comb \inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  & ((\y6~input_o ) # (\x6~input_o ))) # (!\inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  & 
+// (\y6~input_o  & \x6~input_o ))
+
+	.dataa(gnd),
+	.datab(\inst15|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datac(\y6~input_o ),
+	.datad(\x6~input_o ),
+	.cin(gnd),
+	.combout(\inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hFCC0;
+defparam \inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N4
+cycloneiii_lcell_comb \inst17|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] (
+// Equation(s):
+// \inst17|LPM_ADD_SUB_component|auto_generated|sum_eqn [0] = \y7~input_o  $ (\x7~input_o  $ (\inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))
+
+	.dataa(gnd),
+	.datab(\y7~input_o ),
+	.datac(\x7~input_o ),
+	.datad(\inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cin(gnd),
+	.combout(\inst17|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.cout());
+// synopsys translate_off
+defparam \inst17|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .lut_mask = 16'hC33C;
+defparam \inst17|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N6
+cycloneiii_lcell_comb \inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\y7~input_o  & ((\x7~input_o ) # (\inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))) # (!\y7~input_o  & (\x7~input_o  & 
+// \inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ))
+
+	.dataa(gnd),
+	.datab(\y7~input_o ),
+	.datac(\x7~input_o ),
+	.datad(\inst16|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cin(gnd),
+	.combout(\inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hFCC0;
+defparam \inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y10_N8
+cycloneiii_io_ibuf \x8~input (
+	.i(x8),
+	.ibar(gnd),
+	.o(\x8~input_o ));
+// synopsys translate_off
+defparam \x8~input .bus_hold = "false";
+defparam \x8~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y11_N8
+cycloneiii_io_ibuf \y8~input (
+	.i(y8),
+	.ibar(gnd),
+	.o(\y8~input_o ));
+// synopsys translate_off
+defparam \y8~input .bus_hold = "false";
+defparam \y8~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N24
+cycloneiii_lcell_comb \inst18|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] (
+// Equation(s):
+// \inst18|LPM_ADD_SUB_component|auto_generated|sum_eqn [0] = \inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  $ (\x8~input_o  $ (\y8~input_o ))
+
+	.dataa(\inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datab(\x8~input_o ),
+	.datac(\y8~input_o ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst18|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.cout());
+// synopsys translate_off
+defparam \inst18|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .lut_mask = 16'h9696;
+defparam \inst18|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N26
+cycloneiii_lcell_comb \inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  & ((\x8~input_o ) # (\y8~input_o ))) # (!\inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  & 
+// (\x8~input_o  & \y8~input_o ))
+
+	.dataa(\inst17|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datab(\x8~input_o ),
+	.datac(\y8~input_o ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hE8E8;
+defparam \inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X0_Y22_N15
+cycloneiii_io_ibuf \x9~input (
+	.i(x9),
+	.ibar(gnd),
+	.o(\x9~input_o ));
+// synopsys translate_off
+defparam \x9~input .bus_hold = "false";
+defparam \x9~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y4_N15
+cycloneiii_io_ibuf \y9~input (
+	.i(y9),
+	.ibar(gnd),
+	.o(\y9~input_o ));
+// synopsys translate_off
+defparam \y9~input .bus_hold = "false";
+defparam \y9~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N12
+cycloneiii_lcell_comb \inst19|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] (
+// Equation(s):
+// \inst19|LPM_ADD_SUB_component|auto_generated|sum_eqn [0] = \inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  $ (\x9~input_o  $ (\y9~input_o ))
+
+	.dataa(\inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datab(gnd),
+	.datac(\x9~input_o ),
+	.datad(\y9~input_o ),
+	.cin(gnd),
+	.combout(\inst19|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.cout());
+// synopsys translate_off
+defparam \inst19|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .lut_mask = 16'hA55A;
+defparam \inst19|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y19_N1
+cycloneiii_io_ibuf \y10~input (
+	.i(y10),
+	.ibar(gnd),
+	.o(\y10~input_o ));
+// synopsys translate_off
+defparam \y10~input .bus_hold = "false";
+defparam \y10~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N22
+cycloneiii_lcell_comb \inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  & ((\x9~input_o ) # (\y9~input_o ))) # (!\inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  & 
+// (\x9~input_o  & \y9~input_o ))
+
+	.dataa(\inst18|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datab(gnd),
+	.datac(\x9~input_o ),
+	.datad(\y9~input_o ),
+	.cin(gnd),
+	.combout(\inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hFAA0;
+defparam \inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X34_Y20_N1
+cycloneiii_io_ibuf \x10~input (
+	.i(x10),
+	.ibar(gnd),
+	.o(\x10~input_o ));
+// synopsys translate_off
+defparam \x10~input .bus_hold = "false";
+defparam \x10~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N8
+cycloneiii_lcell_comb \inst20|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] (
+// Equation(s):
+// \inst20|LPM_ADD_SUB_component|auto_generated|sum_eqn [0] = \y10~input_o  $ (\inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  $ (\x10~input_o ))
+
+	.dataa(\y10~input_o ),
+	.datab(gnd),
+	.datac(\inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datad(\x10~input_o ),
+	.cin(gnd),
+	.combout(\inst20|LPM_ADD_SUB_component|auto_generated|sum_eqn [0]),
+	.cout());
+// synopsys translate_off
+defparam \inst20|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .lut_mask = 16'hA55A;
+defparam \inst20|LPM_ADD_SUB_component|auto_generated|sum_eqn[0] .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: LCCOMB_X31_Y22_N10
+cycloneiii_lcell_comb \inst20|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 (
+// Equation(s):
+// \inst20|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  = (\y10~input_o  & ((\inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ) # (\x10~input_o ))) # (!\y10~input_o  & 
+// (\inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout  & \x10~input_o ))
+
+	.dataa(\y10~input_o ),
+	.datab(gnd),
+	.datac(\inst19|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.datad(\x10~input_o ),
+	.cin(gnd),
+	.combout(\inst20|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst20|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .lut_mask = 16'hFAA0;
+defparam \inst20|LPM_ADD_SUB_component|auto_generated|carry_eqn[0]~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+assign z1 = \z1~output_o ;
+
+assign z2 = \z2~output_o ;
+
+assign z3 = \z3~output_o ;
+
+assign z4 = \z4~output_o ;
+
+assign z5 = \z5~output_o ;
+
+assign z6 = \z6~output_o ;
+
+assign z7 = \z7~output_o ;
+
+assign z8 = \z8~output_o ;
+
+assign z9 = \z9~output_o ;
+
+assign z10 = \z10~output_o ;
+
+assign z11 = \z11~output_o ;
+
+endmodule

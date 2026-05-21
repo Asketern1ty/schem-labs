@@ -1,0 +1,11 @@
+vendor_name = ModelSim
+source_file = 1, D:/Quartus/CL_Project_Katolikov_Lab1/CL_Project_Katolikov_Lab1.bdf
+source_file = 1, D:/Quartus/CL_Project_Katolikov_Lab1/LC1.bdf
+source_file = 1, D:/Quartus/CL_Project_Katolikov_Lab1/Waveform.vwf
+source_file = 1, D:/Quartus/CL_Project_Katolikov_Lab1/db/CL_Project_Katolikov_Lab1.cbx.xml
+design_name = CL_Project_Katolikov_Lab1
+instance = comp, \out_y~output , out_y~output, CL_Project_Katolikov_Lab1, 1
+instance = comp, \in_x3~input , in_x3~input, CL_Project_Katolikov_Lab1, 1
+instance = comp, \in_x1~input , in_x1~input, CL_Project_Katolikov_Lab1, 1
+instance = comp, \in_x2~input , in_x2~input, CL_Project_Katolikov_Lab1, 1
+instance = comp, \inst|inst6~0 , inst|inst6~0, CL_Project_Katolikov_Lab1, 1

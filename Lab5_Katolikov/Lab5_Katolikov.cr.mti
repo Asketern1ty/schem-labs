@@ -1,0 +1,15 @@
+D:/ModelSim/modelsim_ase/examples/Lab5_Katolikov/test_decoder3_en.v {1 {vlog -work work -nocovercells D:/ModelSim/modelsim_ase/examples/Lab5_Katolikov/test_decoder3_en.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module test_decoder3_en
+
+Top level modules:
+	test_decoder3_en
+
+} {} {}} D:/ModelSim/modelsim_ase/examples/Lab5_Katolikov/decoder3_en.v {1 {vlog -work work -nocovercells D:/ModelSim/modelsim_ase/examples/Lab5_Katolikov/decoder3_en.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module decoder3_en
+
+Top level modules:
+	decoder3_en
+
+} {} {}}

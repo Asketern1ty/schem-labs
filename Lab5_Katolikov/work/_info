@@ -1,0 +1,37 @@
+m255
+K3
+13
+cModel Technology
+dD:\ModelSim\modelsim_ase\examples\Lab4_Katolikov
+vdecoder3_en
+I2@XJ@Vl;aRi<fZHNL?LNZ2
+VO]nL[`=@M3GdQnUZ0aeV72
+Z0 dD:\ModelSim\modelsim_ase\examples\Lab5_Katolikov
+w1779352808
+8D:/ModelSim/modelsim_ase/examples/Lab5_Katolikov/decoder3_en.v
+FD:/ModelSim/modelsim_ase/examples/Lab5_Katolikov/decoder3_en.v
+L0 1
+Z1 OV;L;6.5b;42
+r1
+31
+Z2 !s102 -nocovercells
+Z3 o-work work -nocovercells -O0
+!s100 iFMAoj=>QF2?d]W]NmSUR1
+!s85 0
+!s101 -O0
+vtest_decoder3_en
+!s100 >^ldG4a>`4idlK;DeFblV1
+IlO;:GYZoWnEWAIf3G496@0
+VegH4NzbE>?aUTWa;96DVW2
+Z4 dD:\ModelSim\modelsim_ase\examples\Lab5_Katolikov
+w1779352807
+8D:/ModelSim/modelsim_ase/examples/Lab5_Katolikov/test_decoder3_en.v
+FD:/ModelSim/modelsim_ase/examples/Lab5_Katolikov/test_decoder3_en.v
+L0 3
+R1
+r1
+!s85 0
+31
+!s101 -O0
+R2
+R3

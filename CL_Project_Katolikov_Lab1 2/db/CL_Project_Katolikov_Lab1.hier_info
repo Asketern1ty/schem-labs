@@ -1,0 +1,18 @@
+|CL_Project_Katolikov_Lab1
+out_y <= LC1:inst.y
+in_x1 => LC1:inst.x1
+in_x2 => LC1:inst.x2
+in_x3 => LC1:inst.x3
+
+
+|CL_Project_Katolikov_Lab1|LC1:inst
+y <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+x3 => inst.IN0
+x3 => inst.IN1
+x3 => inst2.IN1
+x2 => inst1.IN0
+x2 => inst1.IN1
+x2 => inst2.IN0
+x1 => inst6.IN1
+
+
